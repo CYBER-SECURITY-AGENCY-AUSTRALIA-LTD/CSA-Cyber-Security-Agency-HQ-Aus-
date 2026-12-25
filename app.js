@@ -102,7 +102,7 @@
   if (!enquiryForm) return;
 
   const pathwaySelect = enquiryForm.querySelector('[name="pathway"]');
-  const productPaths = { wardale: ['WARDALE OS', '/platforms/wardale/'], solurius: ['Solurius', '/platforms/solurius/'], autto: ['AUTTO Connect', '/platforms/autto-connect/'], csia: ['CS Insurance', '/platforms/csia/'] };
+  const productPaths = { wardale: ['WARDALE OS', '/platforms/wardale/'], solurius: ['Solurius', '/platforms/solurius/'], autto: ['AUTTO Connect', '/platforms/autto-connect/'], csia: ['CSiA', '/platforms/csia/'] };
   const requestedPathway = new URLSearchParams(window.location.search).get('pathway');
   if (requestedPathway && Object.prototype.hasOwnProperty.call(productPaths, requestedPathway)) {
     pathwaySelect.value = requestedPathway;

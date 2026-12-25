@@ -17,7 +17,7 @@ CSA is an Australian-founded technology institution developing connected systems
 - WARDALE OS — governed work, identity, authority, execution and evidence infrastructure.
 - Solurius — human assurance and workforce intelligence.
 - AUTTO Connect — intelligent automotive operating venture.
-- Cyber Security Insurance Australia (CSiA) — cyber-risk readiness and partner-dependent insurance pathway.
+- Cyber Security Insurance Australia (CSiA) — cyber insurance evidence and partner-dependent insurance pathway.
 - CSA Governance — institutional governance and implementation intellectual property.
 
 ## Public information architecture
