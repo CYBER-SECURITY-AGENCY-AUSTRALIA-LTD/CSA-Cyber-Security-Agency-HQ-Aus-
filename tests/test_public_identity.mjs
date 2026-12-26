@@ -4,7 +4,14 @@ import { readFileSync } from 'node:fs';
 import { PUBLIC_FILES } from '../scripts/build_static.mjs';
 const read = p => readFileSync(new URL(`../${p}`, import.meta.url),'utf8');
 const personal = /\b(?:Fuad|Fred(?:dy)?|Aydinbayzada|Bayzada)\b/i;
-const visible = html => html.replace(/<!--[^]*?-->/g,'').replace(/<[^>]*>/g,' ');
+const visible = html => {
+ let previous, current = html;
+ do {
+  previous = current;
+  current = current.replace(/<!--[^]*?-->/g,'');
+ } while (current !== previous);
+ return current.replace(/<[^>]*>/g,' ');
+};
 test('all published HTML is free of the personal name in text, titles and accessible labels', () => {
  for (const path of PUBLIC_FILES.filter(p=>p.endsWith('.html'))) {
   const html=read(path);
